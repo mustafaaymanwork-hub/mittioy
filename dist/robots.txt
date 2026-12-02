@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darkgrey-rabbit-290117.hostingersite.com/sitemap.xml
